@@ -1,0 +1,18 @@
+{
+    "best_validation_model_by_rmse": {
+        "model": "LSTM",
+        "metric": "Validation_RMSE",
+        "value": 169040.61998790342
+    },
+    "best_test_model_by_rmse": {
+        "model": "LSTM",
+        "metric": "Test_RMSE",
+        "value": 721079.6121059008
+    },
+    "notes": [
+        "Validation RMSE is used as the primary benchmark metric for model comparison.",
+        "Test MAPE should be interpreted with caution because visitor counts during the pandemic period can approach zero, causing percentage errors to explode.",
+        "RMSE and MAE are more stable than MAPE under structural shocks and near-zero actual values.",
+        "More complex models do not necessarily outperform simpler models on short monthly time series with limited sample size."
+    ]
+}

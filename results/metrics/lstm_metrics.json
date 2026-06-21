@@ -1,0 +1,23 @@
+{
+    "LSTM": {
+        "params": {
+            "input_size": 6,
+            "hidden_size": 64,
+            "num_layers": 2,
+            "dropout": 0.2,
+            "batch_size": 32,
+            "learning_rate": 0.001,
+            "epochs": 50
+        },
+        "validation_metrics": {
+            "MAE": 128971.26020408163,
+            "RMSE": 169040.61998790342,
+            "MAPE": 5.371653234667359
+        },
+        "test_metrics": {
+            "MAE": 445412.6933992347,
+            "RMSE": 721079.6121059008,
+            "MAPE": 5820.289294227022
+        }
+    }
+}

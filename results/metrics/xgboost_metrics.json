@@ -1,0 +1,22 @@
+{
+    "XGBoost": {
+        "params": {
+            "n_estimators": 300,
+            "learning_rate": 0.05,
+            "max_depth": 6,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "random_state": 42
+        },
+        "validation_metrics": {
+            "MAE": 541136.7474489796,
+            "RMSE": 623472.3677621556,
+            "MAPE": 21.154534229607496
+        },
+        "test_metrics": {
+            "MAE": 888172.4068877551,
+            "RMSE": 1132073.3356560834,
+            "MAPE": 9588.912551155481
+        }
+    }
+}

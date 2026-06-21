@@ -1,0 +1,50 @@
+[
+    {
+        "date": "2024-02-01",
+        "predicted_total_visitors": 2203269.5
+    },
+    {
+        "date": "2024-03-01",
+        "predicted_total_visitors": 2295641.0
+    },
+    {
+        "date": "2024-04-01",
+        "predicted_total_visitors": 2365259.25
+    },
+    {
+        "date": "2024-05-01",
+        "predicted_total_visitors": 2421457.5
+    },
+    {
+        "date": "2024-06-01",
+        "predicted_total_visitors": 2470026.0
+    },
+    {
+        "date": "2024-07-01",
+        "predicted_total_visitors": 2511752.75
+    },
+    {
+        "date": "2024-08-01",
+        "predicted_total_visitors": 2541975.75
+    },
+    {
+        "date": "2024-09-01",
+        "predicted_total_visitors": 2571817.5
+    },
+    {
+        "date": "2024-10-01",
+        "predicted_total_visitors": 2593018.5
+    },
+    {
+        "date": "2024-11-01",
+        "predicted_total_visitors": 2607091.25
+    },
+    {
+        "date": "2024-12-01",
+        "predicted_total_visitors": 2623283.75
+    },
+    {
+        "date": "2025-01-01",
+        "predicted_total_visitors": 2628231.75
+    }
+]

@@ -1,0 +1,23 @@
+{
+    "LSTM_Attention": {
+        "params": {
+            "input_size": 6,
+            "hidden_size": 64,
+            "num_layers": 2,
+            "dropout": 0.2,
+            "batch_size": 32,
+            "learning_rate": 0.001,
+            "epochs": 50
+        },
+        "validation_metrics": {
+            "MAE": 151161.85204081633,
+            "RMSE": 189709.38957502323,
+            "MAPE": 6.52171417719059
+        },
+        "test_metrics": {
+            "MAE": 843736.3427933673,
+            "RMSE": 1201455.890661283,
+            "MAPE": 10151.530605619817
+        }
+    }
+}
